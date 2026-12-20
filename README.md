@@ -1,6 +1,10 @@
 # AI Skills Burgers v0.1
 
-Библиотека из девяти [Agent Skills](https://agentskills.io/specification) для [Codex](https://developers.openai.com/codex/skills/). Навык входит в контекст по мере использования. Профили подключают только нужные процессы, а `AGENTS.md` проекта остаётся у его владельца.
+Библиотека [Agent Skills](https://agentskills.io/specification) для [Codex](https://developers.openai.com/codex/skills/). Навык входит в контекст по мере использования. Профили подключают только нужные процессы, а `AGENTS.md` проекта остаётся у его владельца.
+
+## Каталог открытых ресурсов
+
+[Тематические индексы и Recommended](catalog/README.md): движки, физика, 3D, звуки, музыка и мобильная оптимизация.
 
 ## Подключить к проекту
 
@@ -22,7 +26,7 @@ python3 ai_skills_burgers/scripts/install.py --target /path/to/project --profile
 | game | efficient-coding, project-architecture, quality-control, ios-optimization |
 | music | open-source-research, project-architecture, ios-optimization |
 
-Профили game и music покрывают базовые процессы разработки. Предметные навыки описаны в дорожной карте. [Дорожная карта](docs/roadmap.md)
+Профили game и music покрывают базовые процессы. [Предметные навыки и дополнительные профили](docs/project-skills.md) можно подключить отдельно. [Дорожная карта](docs/roadmap.md)
 
 ## Обновить, закрепить версию или удалить
 
