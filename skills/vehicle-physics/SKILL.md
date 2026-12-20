@@ -14,3 +14,5 @@ description: "Build or debug vehicle simulation with fixed stepping, suspension,
 **Пример:** Нива и Derevnya Rally: отличить влияние сцепления от ошибки коробки, перенести расчёт между рантаймами.
 
 [Дополнительный материал](https://gafferongames.com/post/fix_your_timestep/)
+
+Если не хватает готового компонента или ассета, открой [выборку открытых ресурсов](references/open-resources.md).

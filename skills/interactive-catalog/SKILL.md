@@ -14,3 +14,5 @@ description: "Build or repair an interactive catalog with stable item IDs, filte
 **Пример:** Secret Hunter: новый порядок карточек не должен переназначить отметки игрока.
 
 [Дополнительный материал](https://github.com/antohaburgers/gta6sekrety/blob/main/README.md)
+
+Если не хватает готового компонента или ассета, открой [выборку открытых ресурсов](references/open-resources.md).

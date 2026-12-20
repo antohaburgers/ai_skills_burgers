@@ -14,3 +14,5 @@ description: "Design or repair a browser game loop with menu, pause, replay, che
 **Пример:** Русы против всех: перезагрузка должна вернуть тот же бой, а не заново начислить награду.
 
 [Дополнительный материал](https://github.com/antohaburgers/strategy_rus/blob/main/README.md)
+
+Если не хватает готового компонента или ассета, открой [выборку открытых ресурсов](references/open-resources.md).

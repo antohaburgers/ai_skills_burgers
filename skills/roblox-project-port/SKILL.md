@@ -14,3 +14,5 @@ description: "Port a browser game to Roblox/Luau and verify client/server behavi
 **Пример:** Перенос Нивы: сверить ощущения и поведение механики, не пересказывая JavaScript строка в строку.
 
 [Дополнительный материал](https://create.roblox.com/docs/studio/testing-modes)
+
+Если не хватает готового компонента или ассета, открой [выборку открытых ресурсов](references/open-resources.md).

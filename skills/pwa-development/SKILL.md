@@ -14,3 +14,5 @@ description: "Design or troubleshoot service worker caching, offline availabilit
 **Пример:** Русы и RIFF FORGE: новая сборка на Pages не должна потерять сохранение или смешать старый HTML с новыми ресурсами.
 
 [Дополнительный материал](https://web.dev/articles/service-worker-lifecycle)
+
+Если не хватает готового компонента или ассета, открой [выборку открытых ресурсов](references/open-resources.md).

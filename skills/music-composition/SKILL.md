@@ -14,3 +14,5 @@ description: "Improve procedural MIDI composition with motifs, phrase developmen
 **Пример:** RIFF FORGE: вместо новой случайной песни развить один принятый 16-тактовый рифф.
 
 [Дополнительный материал](https://github.com/antohaburgers/riff_forge/blob/main/package.json)
+
+Если не хватает готового компонента или ассета, открой [выборку открытых ресурсов](references/open-resources.md).

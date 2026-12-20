@@ -14,3 +14,5 @@ description: "Debug or build Web Audio and Tone.js playback, latency, transport 
 **Пример:** Tokyo Fusion: звук должен начаться от одного нажатия и восстановиться после фона без второй копии музыки.
 
 [Дополнительный материал](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API/Best_practices)
+
+Если не хватает готового компонента или ассета, открой [выборку открытых ресурсов](references/open-resources.md).

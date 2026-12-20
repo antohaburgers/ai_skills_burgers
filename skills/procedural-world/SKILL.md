@@ -14,3 +14,5 @@ description: "Generate deterministic roads, terrain or city chunks and check sea
 **Пример:** Бесконечная дорога: поворот не должен меняться после возврата в уже посещённый чанк.
 
 [Дополнительный материал](https://threejs.org/manual/en/cleanup.html)
+
+Если не хватает готового компонента или ассета, открой [выборку открытых ресурсов](references/open-resources.md).

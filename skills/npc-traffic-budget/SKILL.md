@@ -14,3 +14,5 @@ description: "Design or debug civilian NPC, vehicle traffic or pedestrian simula
 **Пример:** Хабаровск / open world: пробка и пешеходы должны переживать подгрузку соседнего квартала без скачка кадра.
 
 [Дополнительный материал](https://threejs.org/manual/en/optimize-lots-of-objects.html)
+
+Если не хватает готового компонента или ассета, открой [выборку открытых ресурсов](references/open-resources.md).

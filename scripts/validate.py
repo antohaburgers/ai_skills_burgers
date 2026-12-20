@@ -16,7 +16,7 @@ REQUIRED = {
     "README.md", "AGENTS.md", "CHANGELOG.md", "VERSION", "scripts/install.sh",
     "scripts/install.py", "scripts/library.py", "scripts/validate.py",
     "templates/AGENTS.append.md", "tests/test_install.py", "tests/skill-scenarios.tsv",
-    "docs/evaluation.md", "docs/roadmap.md", "docs/project-skills.md",
+    "docs/evaluation.md", "docs/roadmap.md", "docs/project-skills.md", "catalog/README.md",
 }
 
 
@@ -44,7 +44,7 @@ def main():
 
     docs = {path: (ROOT / path).read_bytes() for path in REQUIRED if path.endswith(".md")}
     docs.update({path.relative_to(ROOT).as_posix(): b""
-                 for folder in ("scripts", "profiles", "skills", "tests")
+                 for folder in ("scripts", "profiles", "skills", "tests", "catalog")
                  for path in (ROOT / folder).rglob("*") if regular(path) and "__pycache__" not in path.parts
                  and path.relative_to(ROOT).as_posix() not in docs})
     check_links(docs, "repository")

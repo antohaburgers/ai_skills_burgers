@@ -14,3 +14,5 @@ description: "Profile or optimize a Three.js scene for frame time, draw calls, t
 **Пример:** Derevnya Rally: детализировать грязь, дорогу и окружение без ухудшения управления.
 
 [Дополнительный материал](https://threejs.org/manual/en/cleanup.html)
+
+Если не хватает готового компонента или ассета, открой [выборку открытых ресурсов](references/open-resources.md).
