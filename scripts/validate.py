@@ -16,7 +16,7 @@ REQUIRED = {
     "README.md", "AGENTS.md", "CHANGELOG.md", "VERSION", "scripts/install.sh",
     "scripts/install.py", "scripts/library.py", "scripts/validate.py",
     "templates/AGENTS.append.md", "tests/test_install.py", "tests/skill-scenarios.tsv",
-    "docs/evaluation.md", "docs/roadmap.md",
+    "docs/evaluation.md", "docs/roadmap.md", "docs/project-skills.md",
 }
 
 
@@ -39,8 +39,8 @@ def main():
                     and all(row[field] and row[field].strip() for field in ("prompt", "evidence")),
                     f"Malformed scenario on line {reader.line_num}")
             outcomes.add((name, trigger))
-    require(all((name, trigger) in outcomes for name in CORE for trigger in ("true", "false")),
-            "Missing a positive or negative scenario for a core skill")
+    require(all((name, trigger) in outcomes for name in skills for trigger in ("true", "false")),
+            "Missing a positive or negative scenario for a skill")
 
     docs = {path: (ROOT / path).read_bytes() for path in REQUIRED if path.endswith(".md")}
     docs.update({path.relative_to(ROOT).as_posix(): b""
