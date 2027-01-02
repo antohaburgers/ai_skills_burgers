@@ -1329,6 +1329,39 @@
       "skills": [
         "audio-engine"
       ]
+    },
+    {
+      "id": "kdbush",
+      "category": "world-generation",
+      "name": "KDBush",
+      "url": "https://github.com/mourner/kdbush",
+      "purpose": "Поиск по радиусу среди неподвижных точек X/Z. Вариант для готового индекса в одном передаваемом буфере, а не замена сетки по умолчанию.",
+      "technology": "JS (ESM), TypedArray, ArrayBuffer",
+      "license": "ISC",
+      "commercial": "Да. Во всех копиях сохранить уведомление © 2026 Vladimir Agafonkin и разрешение из [LICENSE](https://github.com/mourner/kdbush/blob/v4.1.0/LICENSE).",
+      "reference": "npm kdbush@4.1.0 · fd8deb4a173b1db1d90a47bed759d71cb9a399d9",
+      "package": "https://www.npmjs.com/package/kdbush/v/4.1.0",
+      "size": "39 122 байта распакованный npm; исходный index.js 12 973 байта. Это не размер сборки.",
+      "dependencies": "Нет обязательных зависимостей или платных API.",
+      "mobile": "Node 24.24.0, Linux x64: [4 096 синтетических запросов](../../research/2027-01-02-static-points.md), без проверки Safari и FPS.",
+      "pages": "При локальной сборке не требует сети; при необходимости закешировать вместе с приложением.",
+      "effort": "Низкая для статических точек, выше при смене геометрии.",
+      "example": "После finish() запрашивать withinInto с запасом на самый толстый ствол, затем проверять радиус каждого кандидата. Читать только заполненную часть буфера.",
+      "limitations": "Не для движущихся NPC. Пропускать пустые наборы. На небольших участках сначала проверить прямой перебор и сетку. При переносе индекса отдельно сохранять связь ID с объектами.",
+      "status": "tested",
+      "recommended": false,
+      "ratings": {
+        "performance": 3,
+        "quality": 4,
+        "ease": 4,
+        "versatility": 3,
+        "mobile": 3
+      },
+      "rating_basis": "preliminary",
+      "skills": [
+        "procedural-world"
+      ],
+      "reviewed": "2027-01-02"
     }
   ]
 }
